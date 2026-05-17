@@ -1,0 +1,16 @@
+com\jobtracker\userservice\entity\User$UserBuilder.class
+com\jobtracker\userservice\security\SecurityConfig.class
+com\jobtracker\userservice\UserServiceApplication.class
+com\jobtracker\userservice\dto\RegisterRequest.class
+com\jobtracker\userservice\dto\ErrorResponse$ErrorResponseBuilder.class
+com\jobtracker\userservice\security\JwtUtil.class
+com\jobtracker\userservice\service\AuthService.class
+com\jobtracker\userservice\security\JwtAuthFilter.class
+com\jobtracker\userservice\dto\ErrorResponse.class
+com\jobtracker\userservice\controller\UserController.class
+com\jobtracker\userservice\entity\User.class
+com\jobtracker\userservice\exception\GlobalExceptionHandler.class
+com\jobtracker\userservice\dto\AuthResponse$AuthResponseBuilder.class
+com\jobtracker\userservice\dto\AuthResponse.class
+com\jobtracker\userservice\dto\LoginRequest.class
+com\jobtracker\userservice\repository\UserRepository.class

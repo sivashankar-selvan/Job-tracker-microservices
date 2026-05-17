@@ -1,0 +1,6 @@
+com\jobtracker\gateway\config\GatewayConfig.class
+com\jobtracker\gateway\controller\FallbackController.class
+com\jobtracker\gateway\security\JwtUtil.class
+com\jobtracker\gateway\config\SecurityConfig.class
+com\jobtracker\gateway\security\JwtAuthenticationFilter.class
+com\jobtracker\gateway\ApiGatewayApplication.class

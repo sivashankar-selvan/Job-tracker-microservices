@@ -1,0 +1,5 @@
+D:\PROJECTS\microservices\notification-service\src\main\java\com\jobtracker\notificationservice\service\EmailService.java
+D:\PROJECTS\microservices\notification-service\src\main\java\com\jobtracker\notificationservice\NotificationServiceApplication.java
+D:\PROJECTS\microservices\notification-service\src\main\java\com\jobtracker\notificationservice\events\JobEvent.java
+D:\PROJECTS\microservices\notification-service\src\main\java\com\jobtracker\notificationservice\consumer\JobEventConsumer.java
+D:\PROJECTS\microservices\notification-service\src\main\java\com\jobtracker\notificationservice\config\KafkaConsumerConfig.java

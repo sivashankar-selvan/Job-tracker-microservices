@@ -1,0 +1,13 @@
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\repository\UserRepository.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\service\AuthService.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\UserServiceApplication.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\security\JwtAuthFilter.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\security\JwtUtil.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\dto\LoginRequest.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\dto\RegisterRequest.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\dto\ErrorResponse.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\dto\AuthResponse.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\exception\GlobalExceptionHandler.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\entity\User.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\security\SecurityConfig.java
+D:\PROJECTS\microservices\user-service\src\main\java\com\jobtracker\userservice\controller\UserController.java

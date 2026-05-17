@@ -1,0 +1,6 @@
+com\jobtracker\notificationservice\NotificationServiceApplication.class
+com\jobtracker\notificationservice\config\KafkaConsumerConfig.class
+com\jobtracker\notificationservice\consumer\JobEventConsumer.class
+com\jobtracker\notificationservice\service\EmailService.class
+com\jobtracker\notificationservice\events\JobEvent$JobEventBuilder.class
+com\jobtracker\notificationservice\events\JobEvent.class

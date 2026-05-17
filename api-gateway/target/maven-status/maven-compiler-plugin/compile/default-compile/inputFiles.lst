@@ -1,0 +1,6 @@
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\config\SecurityConfig.java
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\controller\FallbackController.java
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\config\GatewayConfig.java
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\ApiGatewayApplication.java
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\security\JwtUtil.java
+D:\PROJECTS\microservices\api-gateway\src\main\java\com\jobtracker\gateway\security\JwtAuthenticationFilter.java
